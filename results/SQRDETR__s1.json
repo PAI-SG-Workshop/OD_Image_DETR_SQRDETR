@@ -1,0 +1,11 @@
+{
+ "model": "SQRDETR__s1",
+ "mAP50": 0.9526,
+ "pass": true,
+ "threshold": 0.6,
+ "config": "projects/sqr_detr/configs/dab_detr_r50_50ep_sqr.py",
+ "init": "sqr_dab_detr_r50_50ep.pth",
+ "epochs": 30,
+ "seed": 1,
+ "commit": "e244e6c3da3e84566728c52c21fb061d23ce0e2f"
+}

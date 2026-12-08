@@ -41,13 +41,15 @@ split is not used for model selection. Convergence threshold for this series: mA
 
 | mAP50 (default run) | Seeds at 30 epochs | Status |
 | --- | --- | --- |
-| **0.9506** | 0.951 - 0.951 (n=1) | converged |
+| **0.9506** | 0.950 - 0.953 (n=3) | converged |
 
 All runs (sizes, seeds, 60-epoch runs):
 
 | Run | Variant | Init (official COCO checkpoint) | Epochs | Seed | mAP50 |
 | --- | --- | --- | --- | --- | --- |
 | `SQRDETR` | default | `sqr_dab_detr_r50_50ep.pth` | 30 | 0 | 0.951 |
+| `SQRDETR__s1` | default | `sqr_dab_detr_r50_50ep.pth` | 30 | 1 | 0.953 |
+| `SQRDETR__s2` | default | `sqr_dab_detr_r50_50ep.pth` | 30 | 2 | 0.950 |
 
 Per-run records: `results/*.json` (config, init checkpoint, epochs, seed, upstream commit).
 
